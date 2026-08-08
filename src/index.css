@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-serif-title {
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-style: italic;
+  }
+  .font-cinzel {
+    font-family: 'Cinzel', serif;
+  }
+  .stroke-text {
+    -webkit-text-stroke: 1px #E5E5E5;
+    color: transparent;
+  }
+  .letter-spacing-huge {
+    letter-spacing: -0.04em;
+  }
+  /* Hide scrollbar for clean horizontal scroll chips */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-sheet, .print-sheet * {
+    visibility: visible;
+  }
+  .print-sheet {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background: white !important;
+    color: black !important;
+  }
+}
+

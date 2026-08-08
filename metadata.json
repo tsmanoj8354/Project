@@ -1,0 +1,6 @@
+{
+  "name": "Portfolio Website",
+  "description": "A high-impact interactive portfolio with project showcases, skill matrix, custom profile editor, downloadable resume, and AI recruiter assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
